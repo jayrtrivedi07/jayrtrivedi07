@@ -14,7 +14,7 @@ I build business intelligence solutions that turn raw data into clear, decision-
 ### 📂 What I share here
 
 - [power-bi-dax-patterns](https://github.com/jayaprakashrtrivedi-bot/power-bi-dax-patterns) — reusable DAX measures for time intelligence, ranking and running totals
-- [outlook-expense-mail-to-excel](https://github.com/jayaprakashrtrivedi-bot/outlook-expense-mail-to-excel) — Power Automate + Office Script pattern that logs expense emails into Excel, one sheet per sender
+- [outlook-mail-table-to-excel](https://github.com/jayaprakashrtrivedi-bot/outlook-mail-table-to-excel) — Power Automate + Office Script pattern that logs tables from Outlook emails into Excel, one sheet per sender
 - More Power BI tips, data modeling notes and sample projects coming soon
 
 ### 📫 Connect
